@@ -1,0 +1,23 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "scary:pet_rock",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/rock"
+      },
+      "geometry": {
+        "default": "geometry.rock"
+      },
+      "scripts": {
+        "scale": "1.2"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

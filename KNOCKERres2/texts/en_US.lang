@@ -1,0 +1,5 @@
+entity.knocker:obsesion_for_you.name=The Knocker
+entity.scary:knockerx.name=knocker
+entity.scary:knockerd.name=knocker
+entity.scary:knockerh.name=knocker
+item.spawn_egg.entity.knocker:obsesion_for_you.name=Spawn §4The Knocker

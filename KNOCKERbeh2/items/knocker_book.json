@@ -1,0 +1,19 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "knocker:libro_knocker"
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "§6Libro del Knocker"
+      },
+      "minecraft:icon": {
+        "textures": {
+          "default": "knocker_book"
+        }
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "§7by Poosh §8• Original concept by §6m_productions15 on Java",
+    "name": "§4The Obsessed Knocker Social",
+    "uuid": "b544b2c7-6f0a-49ce-9dd9-2708ccbcc058",
+    "version": [
+      0,
+      1,
+      3
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "§7by Poosh §8• Original concept by §6m_productions15 on Java",
+      "type": "resources",
+      "uuid": "735be36c-ba1d-40fc-9c84-61428473fcfa",
+      "version": [
+        0,
+        1,
+        3
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "af8eef9f-f145-4fde-8478-e6aad735d82f",
+      "version": [
+        1,
+        1,
+        3
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}
